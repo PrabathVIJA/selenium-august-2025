@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-23T08:28:53 IST" name="Suite1" finished-at="2025-07-23T08:31:26 IST" duration-ms="153146">
+    <groups>
+    </groups>
+    <test started-at="2025-07-23T08:28:53 IST" name="Regression1" finished-at="2025-07-23T08:31:26 IST" duration-ms="153146">
+      <class name="org.automation.MyFirstTest">
+        <test-method is-config="true" signature="startDriver()[pri:0, instance:org.automation.MyFirstTest@4c0884e8]" started-at="2025-07-23T08:28:53 IST" name="startDriver" finished-at="2025-07-23T08:29:26 IST" duration-ms="33380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startDriver -->
+        <test-method signature="guestCheckOutUsingDirectBankTransfer()[pri:0, instance:org.automation.MyFirstTest@4c0884e8]" started-at="2025-07-23T08:29:27 IST" name="guestCheckOutUsingDirectBankTransfer" finished-at="2025-07-23T08:30:02 IST" duration-ms="35897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- guestCheckOutUsingDirectBankTransfer -->
+        <test-method is-config="true" signature="quitDriver(org.testng.ITestResult)[pri:0, instance:org.automation.MyFirstTest@4c0884e8]" started-at="2025-07-23T08:30:03 IST" name="quitDriver" finished-at="2025-07-23T08:30:06 IST" duration-ms="3382" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=guestCheckOutUsingDirectBankTransfer status=SUCCESS method=MyFirstTest.guestCheckOutUsingDirectBankTransfer()[pri:0, instance:org.automation.MyFirstTest@4c0884e8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="startDriver()[pri:0, instance:org.automation.MyFirstTest@4c0884e8]" started-at="2025-07-23T08:30:06 IST" name="startDriver" finished-at="2025-07-23T08:30:14 IST" duration-ms="7808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startDriver -->
+        <test-method signature="withLogin()[pri:0, instance:org.automation.MyFirstTest@4c0884e8]" started-at="2025-07-23T08:30:15 IST" name="withLogin" finished-at="2025-07-23T08:31:21 IST" duration-ms="66064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withLogin -->
+        <test-method is-config="true" signature="quitDriver(org.testng.ITestResult)[pri:0, instance:org.automation.MyFirstTest@4c0884e8]" started-at="2025-07-23T08:31:21 IST" name="quitDriver" finished-at="2025-07-23T08:31:26 IST" duration-ms="4669" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=withLogin status=SUCCESS method=MyFirstTest.withLogin()[pri:0, instance:org.automation.MyFirstTest@4c0884e8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- org.automation.MyFirstTest -->
+    </test> <!-- Regression1 -->
+  </suite> <!-- Suite1 -->
+</testng-results>
